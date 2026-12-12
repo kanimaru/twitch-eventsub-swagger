@@ -1227,6 +1227,10 @@
           "is_gift": {
             "type": "boolean",
             "description": "Whether the subscription is a gift."
+          },
+          "is_free_trial": {
+            "type": "boolean",
+            "description": "Whether the subscription starts as a free trial. Is true if the user started a free trial. The notification is sent when the trial starts, before the user's first payment."
           }
         }
       },
@@ -1282,6 +1286,10 @@
           "is_gift": {
             "type": "boolean",
             "description": "Whether the subscription was a gift."
+          },
+          "is_free_trial": {
+            "type": "boolean",
+            "description": "Whether the subscription that ended was a free trial the user never paid for. Is true if the trial ended or was canceled before the first payment. Is false if the user paid at least once, including a trial that converted and was later refunded."
           }
         }
       },
@@ -4547,6 +4555,10 @@
               "duration_months": {
                 "type": "integer",
                 "description": "The number of months the subscription is for."
+              },
+              "is_free_trial": {
+                "type": "boolean",
+                "description": "Whether the notice is for the start of a free trial. Is true if the user started a free trial. A trial start is usually a sub notice, but it's a resub notice if the user subscribed to the channel before through Prime or a gift."
               }
             }
           },
@@ -4599,6 +4611,10 @@
                 "type": "string",
                 "nullable": true,
                 "description": "The user login of the subscription gifter. Is null if is_gift is false or the gift was anonymous."
+              },
+              "is_free_trial": {
+                "type": "boolean",
+                "description": "Whether the notice is for the start of a free trial. Is true if the user started a free trial. A trial start is usually a sub notice, but it's a resub notice if the user subscribed to the channel before through Prime or a gift."
               }
             }
           },
@@ -4896,6 +4912,10 @@
               "duration_months": {
                 "type": "integer",
                 "description": "The number of months the subscription is for."
+              },
+              "is_free_trial": {
+                "type": "boolean",
+                "description": "Whether the notice is for the start of a free trial. Is true if the user started a free trial. A trial start is usually a sub notice, but it's a resub notice if the user subscribed to the channel before through Prime or a gift."
               }
             }
           },
@@ -4948,6 +4968,10 @@
                 "type": "string",
                 "nullable": true,
                 "description": "The user login of the subscription gifter. Is null if is_gift is false or the gift was anonymous."
+              },
+              "is_free_trial": {
+                "type": "boolean",
+                "description": "Whether the notice is for the start of a free trial. Is true if the user started a free trial. A trial start is usually a sub notice, but it's a resub notice if the user subscribed to the channel before through Prime or a gift."
               }
             }
           },
